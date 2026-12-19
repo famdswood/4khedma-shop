@@ -19,8 +19,10 @@ function closeMobileNav() {
 
 /* ── PRODUCTS FILTER & SEARCH ── */
 function filterProducts() {
-  var q = (document.getElementById('productsSearch').value || '').toLowerCase();
-  var activeFilter = (document.querySelector('.filter-tab.active') || {}).dataset.filter || 'all';
+  var input = document.getElementById('productsSearch');
+  var q = (input ? input.value : '').toLowerCase();
+  var activeBtn = document.querySelector('.filter-tab.active');
+  var activeFilter = (activeBtn && activeBtn.dataset && activeBtn.dataset.filter) || 'all';
   document.querySelectorAll('#productsGrid .product-card').forEach(function(card) {
     var name   = (card.dataset.name   || '').toLowerCase();
     var status = (card.dataset.status || '');

@@ -14,8 +14,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- SEO -->
-  <meta name="description" content="4Khedma — منصة برامج الخدمة الكنسية الأرثوذكسية. أدوات برمجية مصممة خصيصاً لخدمة الكنيسة — Khedma Bank و Khedma Bank Winter الإصدار الشتوي.">
-  <meta name="keywords" content="4Khedma, Khedma Bank, Khedma Bank Winter, برامج كنسية, أسئلة كنسية, أسئلة كيهك والميلاد, خدمة الشباب, كنيسة أرثوذكسية">
+  <meta name="description" content="4Khedma — منصة برامج الخدمة الكنسية الأرثوذكسية. نُعيد ابتكار أدوات الخدمة الكنسية عبر برامج تفاعلية احترافية تعمل أوفلاين بالكامل مثل Khedma Bank و Khedma Bank Winter.">
+  <meta name="keywords" content="4Khedma, Khedma Bank, Khedma Bank Winter, منصة برامج كنسية, أسئلة كنسية, أسئلة كيهك والميلاد, خدمة الشباب, كنيسة أرثوذكسية">
   <meta name="author" content="Fam Dawood — 4Khedma">
   <meta name="robots" content="index, follow">
 
@@ -23,7 +23,7 @@
   <meta property="og:type"        content="website">
   <meta property="og:url"         content="https://4khedma.com/">
   <meta property="og:title"       content="4Khedma — منصة برامج الخدمة الكنسية">
-  <meta property="og:description" content="Khedma Bank و Khedma Bank Winter — بنوك الأسئلة الكنسية الشاملة بأوضاع لعب تفاعلية وتعمل بدون إنترنت.">
+  <meta property="og:description" content="نُعيد ابتكار أدوات الخدمة الكنسية — برامج تفاعلية فخمة تعمل أوفلاين بالكامل لخدمة الاجتماعات والنهضات.">
   <meta property="og:image"       content="https://4khedma.com/img/img_01.png">
   <meta property="og:image:width"  content="1200">
   <meta property="og:image:height" content="630">
@@ -33,141 +33,480 @@
   <title>4Khedma — منصة برامج الخدمة الكنسية</title>
   <link rel="icon" type="image/png" href="img/img_01.png">
   <link rel="canonical" href="https://4khedma.com/">
-  <meta name="theme-color" content="#0B3B60">
+  <meta name="theme-color" content="#040b15">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="4Khedma — منصة برامج الخدمة الكنسية">
-  <meta name="twitter:description" content="Khedma Bank — بنك الأسئلة الكنسي الشامل.">
+  <meta name="twitter:description" content="نُعيد ابتكار أدوات الخدمة الكنسية — Khedma Bank و Khedma Bank Winter.">
   <meta name="twitter:image" content="https://4khedma.com/img/img_01.png">
 
   <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=1.1.5">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1.1.9">
   <style>
-    /* Critical fallback styles to prevent any cache lag */
+    /* ── ANNOUNCEMENT BAR ── */
     .announcement-bar {
-      background: linear-gradient(90deg, #091c2f 0%, #0d2944 50%, #091c2f 100%);
-      border-bottom: 1px solid rgba(212, 175, 55, 0.35);
-      color: #ffffff;
-      padding: 10px 16px;
-      position: relative;
-      z-index: 1000;
-      text-align: center;
-      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(90deg, #040b15 0%, #0b2948 50%, #040b15 100%);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+      color: #ffffff; padding: 10px 16px; position: relative; z-index: 1000;
+      text-align: center; font-family: 'Cairo', sans-serif;
     }
     .announcement-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: 13.5px;
+      max-width: 1200px; margin: 0 auto; display: flex; align-items: center;
+      justify-content: center; flex-wrap: wrap; gap: 12px; font-size: 13.5px;
     }
     .announcement-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 3px 12px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, rgba(212, 175, 55, 0.25) 0%, rgba(212, 175, 55, 0.1) 100%);
-      border: 1px solid rgba(212, 175, 55, 0.5);
-      color: #d4af37;
-      font-weight: 800;
-      font-size: 11.5px;
-      letter-spacing: 0.02em;
+      display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px; border-radius: 20px;
+      background: rgba(212, 175, 55, 0.18); border: 1px solid rgba(212, 175, 55, 0.5);
+      color: #f5d878; font-weight: 800; font-size: 11.5px; flex-shrink: 0;
+    }
+    .announcement-text { color: rgba(255, 255, 255, 0.9); line-height: 1.5; }
+    .announcement-text strong { color: #f5d878; font-weight: 800; }
+    .announcement-link {
+      color: #7dd3fc; text-decoration: none; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 4px;
+      transition: color 0.2s, transform 0.2s;
+      border-bottom: 1px dashed rgba(125, 211, 252, 0.65); padding-bottom: 1px; white-space: nowrap;
+    }
+    .announcement-link:hover { color: #ffffff; border-color: #ffffff; transform: translateX(-3px); }
+
+    /* Header Offer Pill */
+    .nav-link.offer-pill {
+      background: linear-gradient(135deg, rgba(11, 59, 96, 0.06) 0%, rgba(212, 175, 55, 0.16) 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.52); color: #0b3b60; font-weight: 800;
+    }
+    .nav-link.offer-pill:hover {
+      background: linear-gradient(135deg, #061424 0%, #0e3558 100%);
+      color: #f5d878; border-color: var(--gold);
+    }
+
+    /* ═══════════════════════════════════════════════════════
+       1. GRAND EDITORIAL CENTERED BRAND HERO (STUDIO FEEL)
+       ═══════════════════════════════════════════════════════ */
+    .brand-hero {
+      position: relative; overflow: hidden;
+      padding: 46px 32px 0;
+      background:
+        radial-gradient(ellipse 68% 48% at 50% 0%, rgba(212, 175, 55, 0.16) 0%, transparent 65%),
+        radial-gradient(ellipse 58% 46% at 50% 58%, rgba(56, 189, 248, 0.18) 0%, transparent 70%),
+        linear-gradient(180deg, #030912 0%, #07192d 58%, #040d19 100%);
+      color: #ffffff; text-align: center;
+    }
+    .brand-hero::after {
+      content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 110px;
+      background: linear-gradient(180deg, transparent 0%, #040b15 100%);
+      pointer-events: none; z-index: 4;
+    }
+    .bh-inner { max-width: 1120px; margin: 0 auto; position: relative; z-index: 2; }
+
+    .bh-brand-lockup {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 14px; margin-bottom: 24px;
+    }
+    .bh-hero-logo-wrap {
+      position: relative; display: flex; align-items: center; justify-content: center;
+    }
+    .bh-hero-logo-wrap::before {
+      content: ''; position: absolute; width: 170px; height: 170px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.34) 0%, rgba(56, 189, 248, 0.16) 48%, transparent 72%);
+      filter: blur(18px); pointer-events: none;
+    }
+    .bh-hero-logo {
+      position: relative; z-index: 1;
+      width: 124px; height: 124px; object-fit: contain; display: block;
+      filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 18px rgba(212, 175, 55, 0.28));
+      animation: bhLogoFloat 5.5s ease-in-out infinite;
+    }
+    @keyframes bhLogoFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    @media (prefers-reduced-motion: reduce) { .bh-hero-logo { animation: none; } }
+
+    .bh-mark-pill {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 6px 20px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      font-family: 'Cairo', sans-serif; font-size: 13px; font-weight: 800;
+      color: #f5d878; letter-spacing: 0.02em;
+    }
+
+    .bh-headline {
+      font-family: 'Cairo', sans-serif; font-weight: 900;
+      font-size: clamp(36px, 5.4vw, 68px); line-height: 1.16;
+      color: #ffffff; margin: 0 auto 22px; max-width: 860px; letter-spacing: -0.025em;
+    }
+    .bh-headline .gold-grad {
+      display: block; margin-top: 4px;
+      background: linear-gradient(135deg, #fff1b8 0%, #e4be4a 48%, #b78921 100%);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .bh-sub {
+      font-family: 'Tajawal', sans-serif; font-size: clamp(16px, 1.5vw, 18.5px); line-height: 1.9;
+      color: rgba(226, 240, 252, 0.78); max-width: 670px; margin: 0 auto 34px;
+    }
+
+    .bh-cta-row {
+      display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 14px;
+      margin-bottom: 46px;
+    }
+    .bh-btn-primary {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 15px 34px; border-radius: 999px; text-decoration: none;
+      background: linear-gradient(135deg, #f5d878 0%, #d4af37 100%); color: #040b15;
+      font-family: 'Cairo', sans-serif; font-weight: 900; font-size: 15.5px;
+      box-shadow: 0 12px 34px rgba(212, 175, 55, 0.36);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .bh-btn-primary:hover { transform: translateY(-3px); box-shadow: 0 18px 42px rgba(212, 175, 55, 0.52); }
+    .bh-btn-ghost {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 15px 28px; border-radius: 999px; text-decoration: none;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1.5px solid rgba(186, 230, 253, 0.32); color: #e0f2fe;
+      font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 15px;
+      backdrop-filter: blur(10px); transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+    }
+    .bh-btn-ghost:hover { background: rgba(56, 189, 248, 0.16); border-color: rgba(125, 211, 252, 0.65); transform: translateY(-3px); }
+
+    /* Panoramic 3-Screen Ecosystem Stage */
+    .bh-panorama {
+      position: relative; max-width: 1040px; margin: 0 auto; height: 390px;
+      perspective: 1400px;
+    }
+    .bh-pano-glow {
+      position: absolute; bottom: -20px; left: 50%; transform: translateX(-50%);
+      width: 78%; height: 220px; border-radius: 50%;
+      background: radial-gradient(ellipse at center, rgba(56, 189, 248, 0.32) 0%, rgba(212, 175, 55, 0.16) 45%, transparent 72%);
+      filter: blur(36px); pointer-events: none; z-index: 0;
+    }
+    .bh-screen {
+      position: absolute; border-radius: 18px; overflow: hidden;
+      background: #07192c;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 30px 75px rgba(0, 0, 0, 0.68);
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
+    }
+    .bh-screen-bar {
+      height: 24px; padding: 0 12px; display: flex; align-items: center; justify-content: space-between;
+      background: rgba(4, 13, 24, 0.92); border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .bh-screen-dots { display: flex; gap: 5px; }
+    .bh-screen-dots i { width: 7px; height: 7px; border-radius: 50%; display: block; font-style: normal; }
+    .bh-screen-dots i:nth-child(1) { background: #e6605a; }
+    .bh-screen-dots i:nth-child(2) { background: #e8b74f; }
+    .bh-screen-dots i:nth-child(3) { background: #57c25b; }
+    .bh-screen-lbl { font-family: 'Cairo', sans-serif; font-size: 10.5px; font-weight: 700; color: rgba(224, 242, 254, 0.7); }
+    .bh-screen img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+
+    /* Center Hero Screen */
+    .bh-screen.sc-center {
+      width: 60%; left: 50%; top: 0; z-index: 3;
+      transform: translateX(-50%);
+      border-color: rgba(125, 211, 252, 0.45);
+      box-shadow: 0 36px 90px rgba(0, 0, 0, 0.78), 0 0 40px rgba(56, 189, 248, 0.2);
+    }
+    .bh-screen.sc-center:hover { transform: translateX(-50%) translateY(-8px) scale(1.015); }
+
+    /* Left Wing Screen */
+    .bh-screen.sc-left {
+      width: 44%; left: 0; top: 64px; z-index: 2;
+      transform: rotateY(16deg) rotateZ(-2.5deg);
+      opacity: 0.9; border-color: rgba(125, 211, 252, 0.28);
+    }
+    .bh-screen.sc-left:hover { z-index: 5; transform: rotateY(4deg) rotateZ(0deg) translateY(-10px) scale(1.03); opacity: 1; }
+
+    /* Right Wing Screen */
+    .bh-screen.sc-right {
+      width: 44%; right: 0; top: 64px; z-index: 2;
+      transform: rotateY(-16deg) rotateZ(2.5deg);
+      opacity: 0.9; border-color: rgba(212, 175, 55, 0.35);
+    }
+    .bh-screen.sc-right:hover { z-index: 5; transform: rotateY(-4deg) rotateZ(0deg) translateY(-10px) scale(1.03); opacity: 1; }
+
+    /* ── ARCHITECTURAL BRAND RIBBON ── */
+    .brand-ribbon {
+      background: #040b15;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+      padding: 20px 24px;
+    }
+    .brand-ribbon-inner {
+      max-width: 1180px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 28px;
+      font-family: 'Cairo', sans-serif; font-size: 13px; font-weight: 800; color: rgba(224, 242, 254, 0.8);
+    }
+    .brand-ribbon-inner .sep { color: var(--gold); font-size: 11px; opacity: 0.7; }
+
+    /* ═══════════════════════════════════════════════════════
+       2. FULL-WIDTH EDITORIAL PRODUCT SHOWCASES (APPLE STYLE)
+       ═══════════════════════════════════════════════════════ */
+    .editorial-products {
+      padding: 96px 40px 84px;
+      background: #f6f9fc;
+    }
+    .ep-container { max-width: 1200px; margin: 0 auto; }
+    .ep-top-head {
+      display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+    .ep-top-head .section-title { margin-bottom: 0; }
+    .ep-search-wrap { position: relative; width: 100%; max-width: 290px; }
+    .ep-search-wrap input {
+      width: 100%; padding: 12px 42px 12px 16px; border-radius: 999px;
+      border: 1.5px solid rgba(11, 59, 96, 0.14); background: #ffffff;
+      font-family: 'Cairo', sans-serif; font-size: 13.5px; color: var(--blue);
+      box-shadow: 0 4px 16px rgba(11, 59, 96, 0.05); outline: none; transition: border-color 0.2s;
+    }
+    .ep-search-wrap input:focus { border-color: var(--gold); }
+    .ep-search-wrap .icon { position: absolute; right: 15px; top: 50%; transform: translateY(-50%); font-size: 14px; opacity: 0.55; pointer-events: none; }
+
+    .editorial-stack { display: flex; flex-direction: column; gap: 36px; }
+
+    .showcase-band {
+      position: relative; border-radius: 32px; overflow: hidden; cursor: pointer;
+      display: grid; grid-template-columns: 0.96fr 1.04fr; align-items: center; gap: 44px;
+      padding: 50px 48px;
+      color: #ffffff;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    .showcase-band:hover { transform: translateY(-5px); }
+
+    /* Band 1: Royal Winter Showcase */
+    .showcase-band.band-winter {
+      background:
+        radial-gradient(circle at 18% 22%, rgba(56, 189, 248, 0.28) 0%, transparent 48%),
+        radial-gradient(circle at 86% 85%, rgba(212, 175, 55, 0.16) 0%, transparent 45%),
+        linear-gradient(135deg, #051221 0%, #0a2948 54%, #0f3d68 100%);
+      border: 1.5px solid rgba(125, 211, 252, 0.34);
+      box-shadow: 0 28px 70px rgba(7, 25, 44, 0.22);
+    }
+    /* Band 2: Royal Classic Navy & Gold Showcase (Reversed Z-pattern) */
+    .showcase-band.band-classic {
+      grid-template-columns: 1.04fr 0.96fr;
+      background:
+        radial-gradient(circle at 84% 22%, rgba(212, 175, 55, 0.26) 0%, transparent 46%),
+        radial-gradient(circle at 15% 84%, rgba(22, 78, 122, 0.3) 0%, transparent 50%),
+        linear-gradient(135deg, #071628 0%, #102a49 52%, #183a61 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.38);
+      box-shadow: 0 28px 70px rgba(7, 25, 44, 0.2);
+    }
+
+    .sb-story { position: relative; z-index: 2; text-align: right; }
+    .sb-brand-row { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .sb-emblem {
+      width: 58px; height: 58px; object-fit: contain; border-radius: 16px; padding: 6px;
+      background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.22);
       flex-shrink: 0;
     }
-    .announcement-text {
-      color: rgba(255, 255, 255, 0.9);
-      line-height: 1.5;
+    .sb-tag {
+      display: inline-block; padding: 4px 13px; border-radius: 999px;
+      font-family: 'Cairo', sans-serif; font-size: 11.5px; font-weight: 800;
     }
-    .announcement-text strong {
-      color: #d4af37;
-      font-weight: 800;
+    .band-winter .sb-tag  { background: rgba(56, 189, 248, 0.18); border: 1px solid rgba(125, 211, 252, 0.45); color: #bae6fd; }
+    .band-classic .sb-tag { background: rgba(212, 175, 55, 0.18); border: 1px solid rgba(245, 216, 120, 0.48); color: #fbe492; }
+
+    .sb-title {
+      font-family: 'Cairo', sans-serif; font-weight: 900;
+      font-size: clamp(28px, 3vw, 40px); line-height: 1.2; color: #ffffff; margin-bottom: 14px;
     }
-    .announcement-link {
-      color: #d4af37;
-      text-decoration: none;
-      font-weight: 800;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      transition: color 0.2s, transform 0.2s;
-      border-bottom: 1px dashed rgba(212, 175, 55, 0.6);
-      padding-bottom: 1px;
-      white-space: nowrap;
+    .sb-desc {
+      font-family: 'Tajawal', sans-serif; font-size: 15.5px; line-height: 1.9;
+      color: rgba(226, 240, 252, 0.85); margin-bottom: 24px;
     }
-    .announcement-link:hover {
-      color: #ffffff;
-      border-color: #ffffff;
-      transform: translateX(-3px);
+
+    .sb-metrics {
+      display: flex; flex-wrap: wrap; gap: 22px; margin-bottom: 28px;
+      padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, 0.12); border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     }
-    @media (max-width: 640px) {
-      .announcement-inner {
-        padding: 8px 14px;
-        font-size: 12px;
-        gap: 8px;
-      }
+    .sb-metric b { display: block; font-family: 'Cairo', sans-serif; font-weight: 900; font-size: 20px; color: var(--gold); line-height: 1.2; }
+    .sb-metric span { display: block; font-family: 'Tajawal', sans-serif; font-size: 12px; color: rgba(224, 242, 254, 0.76); margin-top: 2px; }
+
+    .sb-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .sb-btn-main {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 26px; border-radius: 999px; border: none; cursor: pointer; text-decoration: none;
+      background: linear-gradient(135deg, #f5d878 0%, #d4af37 100%); color: #05111f;
+      font-family: 'Cairo', sans-serif; font-weight: 900; font-size: 14.5px;
+      box-shadow: 0 10px 26px rgba(212, 175, 55, 0.34); transition: transform 0.2s, box-shadow 0.2s;
     }
-    .product-card.soon {
-      border: 1.5px dashed rgba(70, 130, 190, 0.45);
-      background: linear-gradient(155deg, #f3f7fb 0%, #e5eff8 100%);
-      position: relative;
-      overflow: hidden;
+    .sb-btn-main:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(212, 175, 55, 0.5); }
+    .sb-btn-sub {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 12px 22px; border-radius: 999px; text-decoration: none;
+      background: rgba(255, 255, 255, 0.08); border: 1.5px solid rgba(255, 255, 255, 0.24);
+      color: #ffffff; font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 13.5px;
+      transition: background 0.2s, border-color 0.2s;
     }
-    .product-card.soon:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 16px 36px rgba(11, 59, 96, 0.12);
-      border-color: rgba(70, 130, 190, 0.8);
+    .sb-btn-sub:hover { background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.45); }
+    .sb-price-note {
+      margin-top: 14px; font-family: 'Tajawal', sans-serif; font-size: 13px; color: rgba(224, 242, 254, 0.72);
     }
-    .winter-thumb {
-      background: linear-gradient(135deg, #0b2d4c 0%, #134b7a 50%, #1e6d9e 100%);
-      height: 200px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      overflow: hidden;
+    .sb-price-note strong { color: #f5d878; font-family: 'Cairo', sans-serif; }
+
+    /* Visual Screenshot Showcase Side */
+    .sb-media { position: relative; z-index: 2; padding: 10px 0; }
+    .sb-main-shot {
+      border-radius: 20px; overflow: hidden;
+      background: #040d19; border: 1.5px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 26px 60px rgba(0, 0, 0, 0.52);
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .winter-thumb-decor {
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
-      pointer-events: none;
+    .showcase-band:hover .sb-main-shot { transform: scale(1.02) translateY(-4px); }
+    .sb-main-shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+    .sb-inset-shot {
+      position: absolute; bottom: -14px; left: -14px; width: 42%;
+      border-radius: 14px; overflow: hidden;
+      border: 2px solid rgba(212, 175, 55, 0.65);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+      background: #051221;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .winter-icon-badge {
-      width: 76px;
-      height: 76px;
-      border-radius: 22px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1.5px solid rgba(255, 255, 255, 0.35);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #ffffff;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    .band-classic .sb-inset-shot { left: auto; right: -14px; }
+    .showcase-band:hover .sb-inset-shot { transform: translateY(-6px) scale(1.03); }
+    .sb-inset-shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+
+    /* ═══════════════════════════════════════════════════════
+       3. ARCHITECTURAL STUDIO BENTO GRID (BRAND IDENTITY)
+       ═══════════════════════════════════════════════════════ */
+    .bento-section {
+      padding: 88px 40px 96px;
+      background: #ffffff;
+      border-top: 1px solid rgba(11, 59, 96, 0.08);
     }
-    .winter-icon-badge svg {
-      width: 38px !important;
-      height: 38px !important;
-      max-width: 38px !important;
-      max-height: 38px !important;
-      display: block;
+    .bento-inner { max-width: 1200px; margin: 0 auto; }
+    .bento-head { text-align: center; margin-bottom: 46px; }
+
+    .bento-grid {
+      display: grid; grid-template-columns: repeat(12, 1fr); gap: 22px;
     }
-    .badge-soon {
-      background: rgba(28, 110, 168, 0.12);
-      color: #1c6ea8;
-      border: 1px solid rgba(28, 110, 168, 0.3);
+    .bento-tile {
+      border-radius: 28px; padding: 34px 32px; position: relative; overflow: hidden;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
-    .soon-btn {
-      background: #e2e8f0;
-      color: #64748b;
-      cursor: not-allowed;
-      opacity: 0.85;
-      font-weight: 700;
+    .bento-tile:hover { transform: translateY(-4px); }
+
+    /* Tile 1: Vision & Story (7 cols) */
+    .bento-vision {
+      grid-column: span 7;
+      background: linear-gradient(145deg, #061424 0%, #0d2e50 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.32); color: #ffffff;
+      box-shadow: 0 18px 44px rgba(7, 25, 44, 0.14);
+    }
+    .bento-vision-wm {
+      position: absolute; left: -24px; bottom: -24px; width: 190px; height: 190px;
+      opacity: 0.07; pointer-events: none; object-fit: contain;
+    }
+    .bento-kicker {
+      font-family: 'Cairo', sans-serif; font-size: 12px; font-weight: 800;
+      letter-spacing: 0.08em; color: #7dd3fc; display: inline-block;
+    }
+    .bento-title {
+      font-family: 'Cairo', sans-serif; font-weight: 900; font-size: clamp(22px, 2.2vw, 28px);
+      line-height: 1.3; margin: 6px 0 10px;
+    }
+    .bento-text {
+      font-family: 'Tajawal', sans-serif; font-size: 15px; line-height: 1.88;
+      color: rgba(226, 240, 252, 0.85); max-width: 540px;
+    }
+    .bento-link {
+      display: inline-flex; align-items: center; gap: 6px; width: fit-content;
+      font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 14px;
+      color: #f5d878; text-decoration: none; border-bottom: 1.5px dashed rgba(245, 216, 120, 0.55);
+      padding-bottom: 3px; transition: gap 0.2s, color 0.2s;
+    }
+    .bento-link:hover { gap: 10px; color: #ffffff; }
+
+    /* Tile 2: Gold Flagship Metric (5 cols) */
+    .bento-metric {
+      grid-column: span 5;
+      background: linear-gradient(145deg, #fbf4dc 0%, #f3e2a6 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.55); color: #061424;
+      box-shadow: 0 16px 38px rgba(212, 175, 55, 0.18);
+    }
+    .bento-big-num {
+      font-family: 'Cairo', sans-serif; font-weight: 900; font-size: clamp(48px, 5vw, 66px);
+      line-height: 1; color: #07192c; letter-spacing: -0.03em;
+    }
+    .bento-metric h3 { font-family: 'Cairo', sans-serif; font-weight: 900; font-size: 19px; color: #07192c; margin-top: 6px; }
+    .bento-metric p  { font-family: 'Tajawal', sans-serif; font-size: 14px; color: #364152; line-height: 1.75; }
+    .bento-mini-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .bento-mini-tags span {
+      padding: 5px 12px; border-radius: 999px; background: rgba(7, 25, 44, 0.08);
+      font-family: 'Cairo', sans-serif; font-size: 11.5px; font-weight: 800; color: #07192c;
+    }
+
+    /* Tile 3: Dynamic Winter Offer Tile (7 cols) */
+    .bento-offer {
+      grid-column: span 7;
+      background:
+        radial-gradient(circle at 12% 20%, rgba(56, 189, 248, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 88% 82%, rgba(212, 175, 55, 0.24) 0%, transparent 48%),
+        linear-gradient(135deg, #07192c 0%, #0e3458 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.55); color: #ffffff;
+      box-shadow: 0 20px 48px rgba(7, 25, 44, 0.16);
+    }
+    .bo-top { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .bo-emblems { display: flex; align-items: center; }
+    .bo-emblems img {
+      width: 54px; height: 54px; object-fit: contain; border-radius: 14px; padding: 6px;
+      background: rgba(4, 13, 24, 0.85); border: 1.5px solid rgba(125, 211, 252, 0.5);
+    }
+    .bo-emblems img:last-child { margin-inline-start: -12px; border-color: rgba(212, 175, 55, 0.6); }
+    .bo-badge {
+      padding: 5px 13px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16); border: 1px solid rgba(125, 211, 252, 0.45);
+      color: #bae6fd; font-family: 'Cairo', sans-serif; font-size: 11.5px; font-weight: 800;
+    }
+    .bo-badge strong { color: #f5d878; }
+    .bo-cta {
+      display: inline-flex; align-items: center; gap: 8px; width: fit-content;
+      padding: 13px 26px; border-radius: 999px; text-decoration: none;
+      background: linear-gradient(135deg, #f5d878 0%, #d4af37 100%); color: #05111f;
+      font-family: 'Cairo', sans-serif; font-weight: 900; font-size: 14.5px;
+      box-shadow: 0 10px 24px rgba(212, 175, 55, 0.34); transition: transform 0.2s;
+    }
+    .bo-cta:hover { transform: translateY(-2px); }
+
+    /* Tile 4: Future Ecosystem / Roadmap (5 cols) */
+    .bento-future {
+      grid-column: span 5;
+      background: linear-gradient(155deg, #f4f8fc 0%, #eaf2fa 100%);
+      border: 1.5px solid rgba(11, 59, 96, 0.12); color: var(--blue);
+    }
+    .bento-future .bento-kicker { color: #0284c7; }
+    .bento-future .bento-text { color: #52606d; }
+    .bf-btn {
+      display: inline-flex; align-items: center; gap: 7px; width: fit-content;
+      padding: 11px 20px; border-radius: 999px; text-decoration: none;
+      background: var(--blue); color: #ffffff;
+      font-family: 'Cairo', sans-serif; font-weight: 800; font-size: 13.5px;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .bf-btn:hover { background: #144d7d; transform: translateY(-2px); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .showcase-band, .showcase-band.band-classic { grid-template-columns: 1fr; padding: 36px 28px; gap: 32px; }
+      .band-classic .sb-media { order: 2; }
+      .band-classic .sb-story { order: 1; }
+      .bento-vision, .bento-metric, .bento-offer, .bento-future { grid-column: span 12; }
+      .bh-panorama { height: 300px; }
+    }
+    @media (max-width: 680px) {
+      .announcement-inner { padding: 4px 8px; font-size: 12px; gap: 8px; }
+      .brand-hero { padding: 36px 18px 0; }
+      .bh-hero-logo { width: 96px; height: 96px; }
+      .bh-mark-pill { font-size: 11.5px; padding: 5px 14px; }
+      .bh-cta-row { margin-bottom: 36px; }
+      .bh-panorama { height: 220px; }
+      .bh-screen.sc-center { width: 92%; }
+      .bh-screen.sc-left, .bh-screen.sc-right { display: none; }
+      .editorial-products, .bento-section { padding: 60px 18px; }
+      .showcase-band, .showcase-band.band-classic { padding: 28px 20px; border-radius: 24px; }
+      .sb-inset-shot { display: none; }
+      .bento-tile { padding: 26px 20px; border-radius: 22px; }
     }
   </style>
 </head>
@@ -196,7 +535,8 @@
       <span class="logo-title">4<span>Khedma</span></span>
     </a>
     <nav class="header-nav">
-      <a class="nav-link" href="#products">المنتجات</a>
+      <a class="nav-link" href="#products">الإصدارات</a>
+      <a class="nav-link offer-pill" href="winter-offer.html">❄️ العرض الشتوي</a>
       <a class="nav-link" href="about.html">من نحن</a>
       <a class="nav-link accent" href="https://wa.me/201207737965" target="_blank" rel="noopener noreferrer">تواصل معنا</a>
     </nav>
@@ -208,103 +548,247 @@
 
 <!-- Mobile Nav -->
 <nav class="mobile-nav" id="mobile-nav">
-  <a class="nav-link" href="#products" onclick="closeMobileNav()">المنتجات</a>
+  <a class="nav-link" href="#products" onclick="closeMobileNav()">الإصدارات</a>
+  <a class="nav-link offer-pill" href="winter-offer.html" onclick="closeMobileNav()">❄️ العرض الشتوي</a>
   <a class="nav-link" href="about.html">من نحن</a>
   <a class="nav-link accent" href="https://wa.me/201207737965" target="_blank" rel="noopener noreferrer">تواصل معنا</a>
 </nav>
 
-<!-- ══ HERO ══ -->
-<section class="hero">
-  <div class="hero-orb hero-orb-1"></div>
-  <div class="hero-orb hero-orb-2"></div>
-  <div class="hero-orb hero-orb-3"></div>
-  <div class="hero-inner">
-    <div class="hero-content">
-      <span class="hero-eyebrow">منصة برامج الخدمة الكنسية الأرثوذكسية</span>
-      <h1 class="hero-headline">
-        <span>طوّر خدمتك</span><br>
-        <span class="gold">مع 4Khedma</span>
-      </h1>
-      <p class="hero-sub">أدوات برمجية بأفكار مصممة خصيصاً لخدمة الكنيسة الأرثوذكسية</p>
-      <a class="hero-cta" href="#products">استكشف المنتجات</a>
-    </div>
-    <div class="hero-visual">
-      <div class="hero-visual-ring"></div>
-      <div class="hero-visual-ring"></div>
-      <img loading="eager" decoding="async" class="hero-product-img" src="img/img_01.png" alt="4Khedma" onerror="this.classList.add('img-broken')">
-    </div>
-  </div>
-</section>
-
-<!-- ══ PRODUCTS ══ -->
-<section class="section products-section" id="products">
-  <div class="section-inner">
-    <span class="section-label reveal">مكتبة البرامج</span>
-    <h2 class="section-title reveal reveal-delay-1">برامجنا <span>المتاحة</span></h2>
-    <div class="divider reveal reveal-delay-2"></div>
-
-    <div class="products-filter-bar">
-      <div class="search-wrap">
-        <span class="search-icon">🔍</span>
-        <input class="products-search" id="productsSearch" type="text" placeholder="ابحث عن منتج..." oninput="filterProducts()">
+<!-- ═══════════════════════════════════════════════════════
+     1. GRAND EDITORIAL CENTERED BRAND HERO
+     ═══════════════════════════════════════════════════════ -->
+<section class="brand-hero">
+  <div class="bh-inner">
+    <div class="bh-brand-lockup">
+      <div class="bh-hero-logo-wrap">
+        <img class="bh-hero-logo" loading="eager" decoding="async" src="img/img_01.png" alt="4Khedma">
       </div>
-      <div class="filter-tabs">
-        <button class="filter-tab active" data-filter="all"    onclick="setFilter(this,'all')">الكل</button>
-        <button class="filter-tab"        data-filter="active" onclick="setFilter(this,'active')">متاح الآن</button>
-        <button class="filter-tab"        data-filter="soon"   onclick="setFilter(this,'soon')">قريباً</button>
-      </div>
+      <div class="bh-mark-pill">4KHEDMA · منصة البرمجيات الكنسية الأرثوذكسية</div>
     </div>
 
-    <div class="products-grid" id="productsGrid">
+    <h1 class="bh-headline">
+      نُعيد ابتكار أدوات
+      <span class="gold-grad">الخدمة الكنسية</span>
+    </h1>
 
-      <!-- KHEDMA BANK -->
-      <div class="product-card" data-name="khedma bank بنك أسئلة" data-status="active"
-           onclick="window.location.href='products/khedma-bank/'">
-        <div class="product-card-thumb">
-          <img loading="eager" decoding="async" alt="Khedma Bank" src="img/img_02.png" style="display:block;" onerror="this.classList.add('img-broken')">
-        </div>
-        <div class="product-card-body">
-          <span class="product-badge">متاح الآن · v1.1</span>
-          <h3 class="product-name">Khedma Bank</h3>
-          <p class="product-desc">بنك الأسئلة الكنسي الشامل — أكثر من 2500 سؤال في تصنيفات متعددة مع أوضاع لعب تفاعلية، تحكم بالخط، ولوحة نتائج حية.</p>
-          <div class="product-card-footer">
-            <div>
-              <span class="product-price-from">يبدأ من</span>
-              <span class="product-price-val">199 <span>جنيه</span></span>
-            </div>
-            <button class="btn-view" onclick="window.location.href='products/khedma-bank/'; event.stopPropagation();">عرض التفاصيل</button>
-          </div>
-        </div>
-      </div>
+    <p class="bh-sub">
+      نطوّر في 4Khedma برامج وتطبيقات تفاعلية مصمّمة خصيصاً لاجتماعات الشباب والنهضات ومدارس الأحد — بهوية بصرية سينمائية وتعمل أوفلاين بالكامل على كل أجهزة الكنيسة.
+    </p>
 
-      <!-- KHEDMA BANK WINTER (ACTIVE) -->
-      <div class="product-card" data-name="khedma bank winter الشتاء شتوي كيهك الميلاد الغطاس بنك الخدمة" data-status="active"
-           onclick="window.location.href='products/khedma-bank-winter/'">
-        <div class="product-card-thumb winter-thumb" style="height:auto; background:radial-gradient(circle at 50% 42%, #144372 0%, #07192c 100%);">
-          <div class="winter-thumb-decor"></div>
-          <img loading="eager" decoding="async" alt="Khedma Bank Winter" src="img/winter/khedma-bank-winter-emblem.png"
-               style="display:block;object-fit:contain;padding:18px;filter:drop-shadow(0 10px 24px rgba(56,189,248,0.35));"
-               onerror="this.classList.add('img-broken')">
-        </div>
-        <div class="product-card-body">
-          <span class="product-badge" style="background:rgba(2,132,199,0.12);color:#0369a1;border:1px solid rgba(56,189,248,0.4);">❄️ إطلاق جديد · v1.0</span>
-          <h3 class="product-name">Khedma Bank Winter</h3>
-          <p class="product-desc">الإصدار الشتوي والنهضات الكنسية — 1000 سؤال شتوي في 5 أقسام، 4 أنظمة لعب بمحرك تكافؤ رياضي، وملف واحد بدون تسطيب بحجم 17 ميجابايت فقط.</p>
-          <div class="product-card-footer">
-            <div>
-              <span class="product-price-from">يبدأ من</span>
-              <span class="product-price-val">149 <span>جنيه</span></span>
-            </div>
-            <button class="btn-view" onclick="window.location.href='products/khedma-bank-winter/'; event.stopPropagation();">عرض التفاصيل</button>
-          </div>
-        </div>
-      </div>
+    <div class="bh-cta-row">
+      <a class="bh-btn-primary" href="#products">استكشف إصدارات المنصة ↓</a>
+      <a class="bh-btn-ghost" href="winter-offer.html">❄️ العرض الشتوي · وفّر حتى 299 ج</a>
+    </div>
 
+    <!-- 3-Screen Real Software Ecosystem Panorama -->
+    <div class="bh-panorama">
+      <div class="bh-pano-glow"></div>
+
+      <a class="bh-screen sc-left" href="products/khedma-bank-winter/" aria-label="عجلة الحظ — Khedma Bank Winter">
+        <div class="bh-screen-bar">
+          <div class="bh-screen-dots"><i></i><i></i><i></i></div>
+          <span class="bh-screen-lbl">عجلة الحظ · Winter</span>
+        </div>
+        <img loading="eager" decoding="async" src="img/winter/winter_03.jpg" alt="عجلة الحظ الشتوية">
+      </a>
+
+      <a class="bh-screen sc-right" href="products/khedma-bank/" aria-label="Khedma Bank v1.1">
+        <div class="bh-screen-bar">
+          <div class="bh-screen-dots"><i></i><i></i><i></i></div>
+          <span class="bh-screen-lbl">Khedma Bank v1.1</span>
+        </div>
+        <img loading="eager" decoding="async" src="img/img_04.png" alt="واجهة Khedma Bank v1.1">
+      </a>
+
+      <a class="bh-screen sc-center" href="products/khedma-bank-winter/" aria-label="Khedma Bank Winter v1.0">
+        <div class="bh-screen-bar">
+          <div class="bh-screen-dots"><i></i><i></i><i></i></div>
+          <span class="bh-screen-lbl">Khedma Bank Winter · v1.0</span>
+        </div>
+        <img loading="eager" decoding="async" src="img/winter/winter_02.jpg" alt="واجهة Khedma Bank Winter">
+      </a>
     </div>
   </div>
 </section>
 
+<!-- ── ARCHITECTURAL BRAND RIBBON ── -->
+<div class="brand-ribbon">
+  <div class="brand-ribbon-inner">
+    <span>KHEDMA BANK WINTER v1.0</span>
+    <span class="sep">✦</span>
+    <span>KHEDMA BANK v1.1</span>
+    <span class="sep">✦</span>
+    <span>+3550 سؤال كنسي وموسمي</span>
+    <span class="sep">✦</span>
+    <span>يعمل أوفلاين 100%</span>
+    <span class="sep">✦</span>
+    <span>WINDOWS 7 – 11</span>
+  </div>
+</div>
 
+<!-- ═══════════════════════════════════════════════════════
+     2. FULL-WIDTH EDITORIAL PRODUCT SHOWCASES
+     ═══════════════════════════════════════════════════════ -->
+<section class="editorial-products" id="products">
+  <div class="ep-container">
+    <div class="ep-top-head">
+      <div>
+        <span class="section-label">مكتبة إصدارات 4Khedma</span>
+        <h2 class="section-title">برامجنا <span>الرسمية</span></h2>
+      </div>
+      <div class="ep-search-wrap">
+        <span class="icon">🔍</span>
+        <input id="productsSearch" type="text" placeholder="ابحث عن إصدار..." oninput="filterProducts()">
+      </div>
+    </div>
+
+    <div class="editorial-stack" id="productsGrid">
+
+      <!-- SHOWCASE BAND 1: KHEDMA BANK WINTER v1.0 -->
+      <article class="showcase-band band-winter product-card" data-name="khedma bank winter الشتاء شتوي كيهك الميلاد الغطاس بنك الخدمة" data-status="active"
+               onclick="window.location.href='products/khedma-bank-winter/'">
+        <div class="sb-story">
+          <div class="sb-brand-row">
+            <img class="sb-emblem" src="img/winter/khedma-bank-winter-emblem.png" alt="Khedma Bank Winter">
+            <span class="sb-tag">❄️ إصدار جديد · v1.0</span>
+          </div>
+          <h3 class="sb-title">Khedma Bank Winter</h3>
+          <p class="sb-desc">
+            الجيل الجديد لموسم الشتاء والنهضات الكنسية — تجربة ملكية متكاملة تبدأ بمقدمة سينمائية وعجلة حظ بلوجوهات خاصة لكل قسم، مع <strong>1000 سؤال شتوي جديد</strong> ومحرك تكافؤ رياضي في ملف واحد محمول بحجم <strong>17 MB فقط</strong> بدون تسطيب.
+          </p>
+          <div class="sb-metrics">
+            <div class="sb-metric"><b>1000</b><span>سؤال شتوي</span></div>
+            <div class="sb-metric"><b>5</b><span>أقسام متخصصة</span></div>
+            <div class="sb-metric"><b>17 MB</b><span>ملف واحد بدون تسطيب</span></div>
+            <div class="sb-metric"><b>64 / 32</b><span>دعم كل الأجهزة</span></div>
+          </div>
+          <div class="sb-actions">
+            <a class="sb-btn-main" href="products/khedma-bank-winter/" onclick="event.stopPropagation()">استكشف الإصدار ←</a>
+            <a class="sb-btn-sub" href="products/khedma-bank-winter/#download-zone" onclick="event.stopPropagation()">⬇️ تجربة مجانية</a>
+          </div>
+          <p class="sb-price-note">تراخيص مدى الحياة تبدأ من <strong>149 جنيه</strong> (أو <strong>119 ج</strong> في العرض الشتوي)</p>
+        </div>
+
+        <div class="sb-media">
+          <div class="sb-main-shot">
+            <img loading="lazy" decoding="async" src="img/winter/winter_02.jpg" alt="Khedma Bank Winter Screen">
+          </div>
+          <div class="sb-inset-shot">
+            <img loading="lazy" decoding="async" src="img/winter/winter_03.jpg" alt="عجلة الحظ الشتوية">
+          </div>
+        </div>
+      </article>
+
+      <!-- SHOWCASE BAND 2: KHEDMA BANK v1.1 (REVERSED Z-PATTERN) -->
+      <article class="showcase-band band-classic product-card" data-name="khedma bank v1.1 بنك أسئلة شامل عام" data-status="active"
+               onclick="window.location.href='products/khedma-bank/'">
+        <div class="sb-media">
+          <div class="sb-main-shot">
+            <img loading="lazy" decoding="async" src="img/img_04.png" alt="Khedma Bank v1.1 Screen">
+          </div>
+          <div class="sb-inset-shot">
+            <img loading="lazy" decoding="async" src="img/img_05.png" alt="Khedma Bank Modes">
+          </div>
+        </div>
+
+        <div class="sb-story">
+          <div class="sb-brand-row">
+            <img class="sb-emblem" src="img/img_02.png" alt="Khedma Bank v1.1">
+            <span class="sb-tag">★ الإصدار الشامل · v1.1</span>
+          </div>
+          <h3 class="sb-title">Khedma Bank</h3>
+          <p class="sb-desc">
+            المرجع الكنسي الشامل لخدمة الاجتماعات طوال العام — يضم مكتبة ضخمة من <strong>أكثر من 2550 سؤالاً</strong> موزعة على 9 تصنيفات دينية وثقافية مع 4 أنظمة لعب تفاعلية، مؤقت ممتد حتى 60 ثانية، وتحكم كامل بحجم الخط للعرض على البروجيكتور.
+          </p>
+          <div class="sb-metrics">
+            <div class="sb-metric"><b>2550+</b><span>سؤال شامل</span></div>
+            <div class="sb-metric"><b>9</b><span>تصنيفات متنوعة</span></div>
+            <div class="sb-metric"><b>4</b><span>أنظمة لعب</span></div>
+            <div class="sb-metric"><b>100%</b><span>أوفلاين بالكامل</span></div>
+          </div>
+          <div class="sb-actions">
+            <a class="sb-btn-main" href="products/khedma-bank/" onclick="event.stopPropagation()">استكشف الإصدار ←</a>
+            <a class="sb-btn-sub" href="products/khedma-bank/#download-zone" onclick="event.stopPropagation()">⬇️ تجربة مجانية</a>
+          </div>
+          <p class="sb-price-note">تراخيص مدى الحياة تبدأ من <strong>199 جنيه</strong> (أو <strong>159 ج</strong> في العرض الشتوي)</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     3. ARCHITECTURAL STUDIO BENTO GRID
+     ═══════════════════════════════════════════════════════ -->
+<section class="bento-section" id="studio-bento">
+  <div class="bento-inner">
+    <div class="bento-head">
+      <span class="section-label">استوديو 4Khedma</span>
+      <h2 class="section-title">أكثر من برنامج.. <span>منظومة لخدمتك</span></h2>
+      <div class="divider" style="margin:16px auto 0;"></div>
+    </div>
+
+    <div class="bento-grid">
+
+      <!-- Tile 1: Brand Vision & Story -->
+      <div class="bento-tile bento-vision">
+        <img class="bento-vision-wm" src="img/img_01.png" alt="">
+        <div>
+          <span class="bento-kicker">رؤية 4KHEDMA</span>
+          <h3 class="bento-title">برمجيات تُصنع بحب لخدمة الكنيسة الأرثوذكسية</h3>
+          <p class="bento-text">
+            بدأت 4Khedma من احتياج حقيقي داخل الخدمة لتوفير وقت الخدام وتحويل فقرات الأسئلة والمسابقات إلى لحظات ممتعة ومبهرة تشد المخدومين — بأدوات عربية أصيلة، سهلة التشغيل، وتعمل بدون إنترنت في أي قاعة أو مؤتمر.
+          </p>
+        </div>
+        <a class="bento-link" href="about.html">اقرأ قصة 4Khedma كاملة ←</a>
+      </div>
+
+      <!-- Tile 2: Gold Flagship Metric -->
+      <div class="bento-tile bento-metric">
+        <div>
+          <div class="bento-big-num">+3550</div>
+          <h3>سؤال كنسي وثقافي وموسمي</h3>
+          <p>مكتبة متكاملة مراجَعة ومصنّفة حسب مستويات الصعوبة لخدمة الأطفال والإعدادي والثانوي والشباب والخدام على مدار السنة.</p>
+        </div>
+        <div class="bento-mini-tags">
+          <span>أوفلاين 100%</span>
+          <span>ترخيص مدى الحياة</span>
+          <span>دعم مباشر عبر واتساب</span>
+        </div>
+      </div>
+
+      <!-- Tile 3: Dynamic Winter Offer Spotlight (gracefully adapts when offer ends) -->
+      <div class="bento-tile bento-offer" id="bentoOfferTile">
+        <div class="bo-top">
+          <div class="bo-emblems">
+            <img src="img/winter/khedma-bank-winter-emblem.png" alt="Khedma Bank Winter">
+            <img src="img/img_02.png" alt="Khedma Bank v1.1">
+          </div>
+          <span class="bo-badge" id="bentoOfferBadge">❄️ العرض الشتوي · <strong>متبقي 50 من 50 طلباً</strong></span>
+        </div>
+        <div>
+          <h3 class="bento-title" id="bentoOfferTitle">باكدج الإصدارَين معاً — وفّر حتى <span style="color:#f5d878;">299 جنيه</span></h3>
+          <p class="bento-text" id="bentoOfferDesc">احصل على الإصدار الشامل والإصدار الشتوي معاً في باقة واحدة مخفّضة، أو استفد من خصم الشتاء الحصري على كل إصدار منفرداً قبل انتهاء الـ 50 طلباً.</p>
+        </div>
+        <a class="bo-cta" id="bentoOfferCta" href="winter-offer.html">🏆 استكشف العرض الشتوي ←</a>
+      </div>
+
+      <!-- Tile 4: Continuous Platform Expansion -->
+      <div class="bento-tile bento-future">
+        <div>
+          <span class="bento-kicker">توسّع مستمر</span>
+          <h3 class="bento-title">إصدارات وأدوات جديدة في الطريق</h3>
+          <p class="bento-text">
+            4Khedma منصة متجددة — نعمل باستمرار على تطوير إصدارات موسمية وأدوات خدمية جديدة للكنائس. عندك فكرة برنامج محتاجينه في خدمتكم؟ شاركنا إياها مباشرة!
+          </p>
+        </div>
+        <a class="bf-btn" href="https://wa.me/201207737965?text=%D8%B3%D9%84%D8%A7%D9%85%20%D9%88%D9%86%D8%B9%D9%85%D8%A9%20%F0%9F%91%8B%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%AD%20%D9%84%D9%85%D9%86%D8%B5%D8%A9%204Khedma" target="_blank" rel="noopener noreferrer">💬 شاركنا فكرتك عبر واتساب</a>
+      </div>
+
+    </div>
+  </div>
+</section>
 
 <!-- ══ FOOTER ══ -->
 <footer class="site-footer">
@@ -312,7 +796,8 @@
     <div class="footer-logo">4<span>Khedma</span></div>
     <p class="footer-tagline">أدوات برمجية مصممة لخدمة الكنيسة الأرثوذكسية</p>
     <div class="footer-links">
-      <a class="footer-link" href="#products">المنتجات</a>
+      <a class="footer-link" href="#products">الإصدارات</a>
+      <a class="footer-link" href="winter-offer.html">العرض الشتوي</a>
       <a class="footer-link" href="about.html">من نحن</a>
       <a class="footer-link" href="https://wa.me/201207737965" target="_blank" rel="noopener noreferrer">تواصل معنا</a>
     </div>
@@ -327,32 +812,40 @@
   </div>
 </footer>
 
-<!-- WhatsApp Widget -->
-<button class="wa-fab" id="waFab" onclick="toggleWaPanel()" aria-label="تواصل معنا عبر واتساب">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.17 1.558 5.943L.057 23.25a.75.75 0 0 0 .918.919l5.453-1.49A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.944 9.944 0 0 1-5.19-1.453l-.36-.216-3.828 1.045 1.02-3.724-.236-.375A9.944 9.944 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-  <span class="wa-badge">1</span>
-</button>
-<div class="wa-panel" id="waPanel">
-  <div class="wa-panel-header">
-    <div class="wa-avatar"><svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.17 1.558 5.943L.057 23.25a.75.75 0 0 0 .918.919l5.453-1.49A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.944 9.944 0 0 1-5.19-1.453l-.36-.216-3.828 1.045 1.02-3.724-.236-.375A9.944 9.944 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></div>
-    <div class="wa-header-info">
-      <div class="wa-name">4Khedma — الدعم</div>
-      <div class="wa-status">متاح الآن ✓</div>
-    </div>
-    <button class="wa-panel-close" onclick="toggleWaPanel()">✕</button>
-  </div>
-  <div class="wa-chat-body" id="waChatBody">
-    <div class="wa-bubble">أهلاً بك! 👋<br>كيف يمكنني مساعدتك؟ اختر من القائمة:</div>
-    <div class="wa-menu" id="waMainMenu">
-      <button class="wa-menu-btn" onclick="waShowProducts(); event.stopPropagation()">
-        <span>📦 منتجاتنا وأسعارها</span><span class="wa-arrow">←</span>
-      </button>
-    </div>
-  </div>
-</div>
-
 <script src="main.js"></script>
 <script src="offer-config.js"></script>
+<script>
+  /* Sync Bento Offer Tile with live offer-config.js (gracefully switches to Church Packages if offer ends) */
+  (function() {
+    function syncBentoOffer() {
+      var cfg = window.KHEDMA_WINTER_OFFER || { totalSlots: 50, soldSlots: 0, forceEnded: false };
+      var total = Math.max(1, parseInt(cfg.totalSlots, 10) || 50);
+      var sold  = Math.max(0, Math.min(total, parseInt(cfg.soldSlots, 10) || 0));
+      var rem   = Math.max(0, total - sold);
+      var badge = document.getElementById('bentoOfferBadge');
+      var title = document.getElementById('bentoOfferTitle');
+      var desc  = document.getElementById('bentoOfferDesc');
+      var cta   = document.getElementById('bentoOfferCta');
+
+      if (cfg.forceEnded || rem <= 0) {
+        if (badge) badge.innerHTML = '⛪ باقات الكنائس والمؤتمرات';
+        if (title) title.innerHTML = 'تجهيز شامل لخدمة <span style="color:#f5d878;">كنيستك بالكامل</span>';
+        if (desc)  desc.textContent = 'تحتاج تراخيص متعددة لعدة أجهزة أو تخصيصاً باسم كنيستك؟ تواصل معنا مباشرة عبر واتساب لتجهيز باقة مناسبة لخدمتكم.';
+        if (cta)   { cta.textContent = '💬 تواصل لباقات الكنائس ←'; cta.href = 'https://wa.me/201207737965'; cta.target = '_blank'; }
+        return;
+      }
+      if (badge) badge.innerHTML = '❄️ العرض الشتوي · <strong>متبقي ' + rem + ' من ' + total + ' طلباً</strong>';
+    }
+    syncBentoOffer();
+    if (/^https?:$/i.test(window.location.protocol)) {
+      var s = document.createElement('script');
+      s.src = 'offer-config.js?t=' + Math.floor(Date.now() / 60000);
+      s.onload = syncBentoOffer;
+      document.head.appendChild(s);
+    }
+  })();
+</script>
 <script src="offer-popup.js" data-base=""></script>
+<script src="wa-assistant.js" data-base=""></script>
 </body>
 </html>
