@@ -171,19 +171,43 @@ function toggleWaPanel() {
 function waShowProducts() {
   var menu = document.getElementById('waMainMenu');
   if (!menu) return;
+  menu.innerHTML =
+    '<button class="wa-menu-btn" onclick="waShowWinterPlans(); event.stopPropagation()">' +
+      '<span>❄️ Khedma Bank Winter — يبدأ من 149 جنيه</span><span class="wa-arrow">←</span></button>' +
+    '<button class="wa-menu-btn" onclick="waShowBankPlans(); event.stopPropagation()">' +
+      '<span>📦 Khedma Bank — يبدأ من 199 جنيه</span><span class="wa-arrow">←</span></button>';
+}
+function waShowWinterPlans() {
+  var menu = document.getElementById('waMainMenu');
+  if (!menu) return;
+  menu.innerHTML = [
+    {name:'نسخة واحدة', price:'149 جنيه', devices:'جهاز واحد · مدى الحياة'},
+    {name:'نسختين',     price:'249 جنيه', devices:'جهازان · توفير 50 جنيه'},
+    {name:'3 نسخ',      price:'349 جنيه', devices:'3 أجهزة · توفير 100 جنيه'}
+  ].map(function(p) {
+    return '<button class="wa-menu-btn" onclick="buyProduct(\'' + p.name + '\',\'' + p.price + '\',\'' + p.devices + '\',\'Khedma Bank Winter\'); event.stopPropagation()">' +
+      '<span>❄️ ' + p.name + ' — ' + p.price + '</span><span class="wa-arrow">←</span></button>';
+  }).join('') +
+  '<button class="wa-menu-btn" onclick="waShowProducts(); event.stopPropagation()" style="opacity:0.8;"><span>↩ رجوع للمنتجات</span><span class="wa-arrow">→</span></button>';
+}
+function waShowBankPlans() {
+  var menu = document.getElementById('waMainMenu');
+  if (!menu) return;
   menu.innerHTML = [
     {name:'الخادم',    price:'199 جنيه', devices:'جهاز واحد'},
     {name:'الذهبية',   price:'449 جنيه', devices:'3 أجهزة'},
     {name:'VIP',       price:'699 جنيه', devices:'3 أجهزة + تخصيص'},
     {name:'مخصص',     price:'تواصل معنا', devices:'أجهزة غير محدودة'}
   ].map(function(p) {
-    return '<button class="wa-menu-btn" onclick="buyProduct(\'' + p.name + '\',\'' + p.price + '\',\'' + p.devices + '\'); event.stopPropagation()">' +
+    return '<button class="wa-menu-btn" onclick="buyProduct(\'' + p.name + '\',\'' + p.price + '\',\'' + p.devices + '\',\'Khedma Bank\'); event.stopPropagation()">' +
       '<span>📦 ' + p.name + ' — ' + p.price + '</span><span class="wa-arrow">←</span></button>';
-  }).join('');
+  }).join('') +
+  '<button class="wa-menu-btn" onclick="waShowProducts(); event.stopPropagation()" style="opacity:0.8;"><span>↩ رجوع للمنتجات</span><span class="wa-arrow">→</span></button>';
 }
-function buyProduct(plan, price, devices) {
-  var msg = 'أهلاً 👋 أنا مهتم بـ Khedma Bank\n\nالخطة: ' + plan + '\nالسعر: ' + price + (devices ? '\nالتفاصيل: ' + devices : '') + '\n\nممكن تساعدني في إتمام الطلب؟';
-  window.open('https://wa.me/201285458225?text=' + encodeURIComponent(msg), '_blank');
+function buyProduct(plan, price, devices, productName) {
+  var prod = productName || 'Khedma Bank';
+  var msg = 'أهلاً 👋 أنا مهتم بـ ' + prod + '\n\nالباقة: ' + plan + '\nالسعر: ' + price + (devices ? '\nالتفاصيل: ' + devices : '') + '\n\nممكن تساعدني في إتمام الطلب؟';
+  window.open('https://wa.me/201207737965?text=' + encodeURIComponent(msg), '_blank');
 }
 function contactEnterprise() {
   buyProduct('مخصص', 'تواصل معنا', 'أجهزة غير محدودة');
